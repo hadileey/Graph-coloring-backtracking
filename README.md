@@ -19,7 +19,7 @@ Color a **5-node path graph** using **2 colors** such that adjacent nodes have d
 
 ## 📊 Graph Representation
 
-![Graph Diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Path_graph_P5.svg/512px-Path_graph_P5.svg.png)
+![Graph Diagram](images/graph.png)
 
 ```
 1 — 2 — 3 — 4 — 5
